@@ -96,6 +96,10 @@ h2.big{margin:0;font-size:clamp(64px,9vw,140px);line-height:.86;text-transform:u
 .songs .top p{margin:0;font-size:17px;color:var(--mint)}
 .follow{display:inline-flex;align-items:center;gap:10px;background:var(--tan);color:var(--ink);font-weight:700;font-size:15px;padding:14px 22px;border-radius:999px;text-decoration:none}
 .follow:hover{color:var(--ink);filter:brightness(1.08)}
+.songlist{list-style:none;margin:0;padding:0;max-width:760px}
+.songlist li:last-child .song{border-bottom:1px solid var(--forest)}
+.noorder{display:block;margin-bottom:6px;font-size:20px;font-weight:700;color:var(--tan)}
+.songs .top{max-width:760px}
 .song{display:flex;width:100%;text-align:left;align-items:center;gap:14px;padding:12px 0;background:none;border:0;border-top:1px solid var(--forest);cursor:pointer;color:inherit}
 .song img{width:56px;height:56px;flex:none;object-fit:cover;background:var(--forest)}
 .st{min-width:0;flex:1}
@@ -543,10 +547,10 @@ footer{padding:56px 20px}
 <div class="wrap">
 <h2 class="disp big">Top 50 <span class="accent">songs</span></h2>
 <div class="top">
-<p>In no particular order. Hit play on any of them, or take the whole thing with you.</p>
+<p><strong class="noorder">This list is in no particular order.</strong> Hit play on any song, or take the whole thing with you.</p>
 <a class="follow" href="https://open.spotify.com/playlist/02sA8G4o48smyf0j62RRKT" target="_blank" rel="noopener">Follow the playlist on Spotify <span aria-hidden="true">&rarr;</span></a>
 </div>
-<ul class="grid">
+<ul class="songlist">
 <li><button type="button" class="song play" data-uri="spotify:track:1yaZAY2LyK4sH0PVr1cxcm" data-kind="Song" data-title="Golden Gallows" data-artist="Gerry Read" data-cover="https://i.scdn.co/image/ab67616d00001e029ef8f18d712850e97624541f"><img src="https://i.scdn.co/image/ab67616d00001e029ef8f18d712850e97624541f" alt="" width="56" height="56" loading="lazy"><span class="st"><span class="stt">Golden Gallows</span><span class="sta">Gerry Read</span></span><span class="sico" aria-hidden="true">&#9654;</span></button></li>
 <li><button type="button" class="song play" data-uri="spotify:track:22l7ocwYpEYGvYpM9T2C5K" data-kind="Song" data-title="maggots for brains" data-artist="Olivia Rodrigo" data-cover="https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46"><img src="https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46" alt="" width="56" height="56" loading="lazy"><span class="st"><span class="stt">maggots for brains</span><span class="sta">Olivia Rodrigo</span></span><span class="sico" aria-hidden="true">&#9654;</span></button></li>
 <li><button type="button" class="song play" data-uri="spotify:track:7dxizz58rFUUPFSnnpNN1C" data-kind="Song" data-title="Caught In A Jam" data-artist="Portraits Of Tracy" data-cover="https://i.scdn.co/image/ab67616d00001e02ff6d317a03fa16043aa586cf"><img src="https://i.scdn.co/image/ab67616d00001e02ff6d317a03fa16043aa586cf" alt="" width="56" height="56" loading="lazy"><span class="st"><span class="stt">Caught In A Jam</span><span class="sta">Portraits Of Tracy</span></span><span class="sico" aria-hidden="true">&#9654;</span></button></li>

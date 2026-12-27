@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Top 25 Albums of 2026 | Rishi</title>
+<title>18th Annual Best Music of 2026 | Rishi</title>
 <meta name="description" content="My 17th annual music review: the top 25 albums and 50 songs of 2026, with a write-up for every album.">
-<meta property="og:title" content="Top 25 Albums of 2026">
+<meta property="og:title" content="18th Annual Best Music of 2026">
 <meta property="og:description" content="The top 25 albums and 50 songs of 2026, counting down, with a write-up for every album.">
 <meta property="og:image" content="https://i.scdn.co/image/ab67616d0000b27325a647ace83ba32770ab5d0f">
 <meta name="theme-color" content="#123D33">
@@ -32,7 +32,7 @@ button{font-family:inherit}
 .hnav a,.hbtn{color:var(--paper);text-decoration:none;font:500 15px Inter,sans-serif;padding:10px 0;border:0;border-bottom:2px solid var(--tan);background:none;cursor:pointer}
 .hnav a:hover,.hbtn:hover{color:var(--tan)}
 .kicker{margin:0 0 20px;font-size:14px;font-weight:500;color:var(--peri);letter-spacing:2px}
-h1{margin:0;font-size:clamp(80px,14vw,220px);line-height:.84;letter-spacing:-.03em;text-transform:uppercase;color:var(--paper)}
+h1{margin:0;font-size:clamp(60px,12vw,196px);line-height:.84;letter-spacing:-.03em;text-transform:uppercase;color:var(--paper)}
 h1 span,.accent{color:var(--tan)}
 .intro{padding:96px 32px;background:var(--paper)}
 .intro .wrap{max-width:820px}
@@ -91,10 +91,11 @@ h2.big{margin:0;font-size:clamp(64px,9vw,140px);line-height:.86;text-transform:u
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .introacts{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}.introacts .pill{margin-top:0}
 .pill.alt{background:var(--tan-l);color:var(--ink);border:0;font:600 16px Inter,sans-serif;cursor:pointer}.pill.alt:hover{color:var(--ink);filter:brightness(1.08)}
-.plcard{max-width:760px;margin:12px 0 40px;padding:32px;border-radius:20px;background:var(--ink);border:2px solid var(--tan)}
-.plk{margin:0 0 10px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--tan)}
-.plt{margin:0 0 14px;font-size:clamp(44px,6vw,72px);line-height:.9;text-transform:uppercase;color:var(--paper)}
-.pls{margin:0 0 24px;font-size:17px;color:var(--mint)}
+.plcard{max-width:1240px;margin:12px 0 40px;border-radius:20px;background:var(--ink);border:2px solid var(--tan);display:flex;flex-wrap:wrap;overflow:hidden}
+.pltext{position:relative;z-index:1;background:var(--ink);flex:1 1 340px;padding:36px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.mosaic{flex:1.4 1 420px;display:grid;grid-template-columns:repeat(6,1fr);gap:4px;padding:4px;transform:rotate(-3deg) scale(1.12);transform-origin:center}
+.mosaic img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:var(--forest);border-radius:4px}
+.plt{margin:0;font-size:clamp(64px,7vw,104px);line-height:.9;text-transform:uppercase;color:var(--paper)}
 .placts{display:flex;flex-wrap:wrap;gap:12px}
 .plplay{--n:var(--tan);background:var(--tan);color:var(--ink);border:0;font-size:17px;padding:16px 26px}
 .plfollow{background:transparent;border:2px solid var(--peri);color:var(--paper);font-size:17px;padding:14px 24px}.plfollow:hover{color:var(--peri)}
@@ -190,7 +191,7 @@ body.playing #player{transform:none}
 [hidden]{display:none !important}
 @media (max-width:640px){
 .hero{padding:48px 20px 56px}.hnav{margin-bottom:48px;gap:4px 24px}
-.intro{padding:64px 20px}.every{padding:44px 20px 52px}.plcard{padding:24px 20px}
+.intro{padding:64px 20px}.every{padding:44px 20px 52px}.pltext{padding:24px 20px}.mosaic{order:-1;flex-basis:100%;grid-template-columns:repeat(8,1fr);transform:rotate(-3deg) scale(1.15)}
 #tabs{padding:40px 20px 0}.tabbar{gap:4px 28px}
 .sechead{padding:56px 20px 24px}
 .alb{padding:56px 20px}
@@ -214,8 +215,7 @@ footer{padding:56px 20px}
 <nav class="hnav" aria-label="Sections">
 <a href="#intro">Intro</a><button type="button" class="hbtn" data-go="albums">Top 25 albums</button><button type="button" class="hbtn" data-go="songs">Top 50 songs</button>
 </nav>
-<p class="kicker">THE YEAR IN MUSIC</p>
-<h1 class="disp">Top 25<br><span>albums</span><br>of 2026</h1>
+<h1 class="disp">18th annual<br><span>best music</span><br>of 2026</h1>
 </div>
 </header>
 
@@ -631,13 +631,14 @@ footer{padding:56px 20px}
 <div class="wrap">
 <h2 class="disp big">Top 50 <span class="accent">songs</span></h2>
 <div class="plcard">
-<p class="plk">The whole list, one playlist</p>
-<p class="disp plt">All 50 songs,<br><span class="accent">ready to go</span></p>
-<p class="pls">Press play here, or follow it on Spotify and take it with you.</p>
+<div class="pltext">
+<p class="disp plt">The<br><span class="accent">playlist</span></p>
 <div class="placts">
-<button type="button" class="btn play plplay" data-uri="spotify:playlist:02sA8G4o48smyf0j62RRKT" data-kind="Playlist" data-title="Top 50 songs of 2026" data-artist="Rishi" data-cover=""><span aria-hidden="true">&#9654;</span> Play it here</button>
-<a class="btn plfollow" href="https://open.spotify.com/playlist/02sA8G4o48smyf0j62RRKT" target="_blank" rel="noopener">Follow on Spotify <span aria-hidden="true">&rarr;</span></a>
+<button type="button" class="btn play plplay" data-uri="spotify:playlist:02sA8G4o48smyf0j62RRKT" data-kind="Playlist" data-title="Top 50 songs of 2026" data-artist="Rishi" data-cover=""><span aria-hidden="true">&#9654;</span> Play</button>
+<a class="btn plfollow" href="https://open.spotify.com/playlist/02sA8G4o48smyf0j62RRKT" target="_blank" rel="noopener">Follow on Spotify <span aria-hidden="true">&#8599;</span></a>
 </div>
+</div>
+<div class="mosaic" aria-hidden="true"><img src="https://i.scdn.co/image/ab67616d00001e029ef8f18d712850e97624541f" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e02ff6d317a03fa16043aa586cf" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e027218ca8abd86974f8635959f" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e0258e6ed619438202bb108ec6f" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e02ff70e306fc821eefc96552c1" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e02117fa2e60be61cd93624753b" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e0225a647ace83ba32770ab5d0f" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e02c43d2417c2528800505e7f55" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e0236901d39156947dad999e40e" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e027bff89cf90806ae22a6b72df" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e0285d0cb92d7db845eb139182f" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e02ce3bd401462e35ba0364525e" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e02ca47a5f7da20190495b04adc" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e023d9cbc8a452281b20222b918" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e028feb34dd87c2b399512b5de0" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e02862a5ddd3d40bde9e27c358d" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e0219b22e6ea5532d91cebab114" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e027f7c12b29541d4d1128f8590" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e02726ad1d9add372af881f5036" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e02c456875e0df6d8195f4b5545" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e024821b77fd92093513d7634b5" alt="" loading="lazy"><img src="https://i.scdn.co/image/ab67616d00001e02238e2ff91714a8db91b8a64d" alt="" loading="lazy"></div>
 </div>
 <p class="noorder2"><strong class="noorder">This list is in no particular order.</strong></p>
 <div class="mix" id="mix">
